@@ -1,0 +1,12 @@
+/home/ivanko/projects/demo/src/main/java/company/project/demo/model/Project.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/DemoApplication.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/model/TaskStatus.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/exception/GlobalExceptionHandler.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/exception/ResourceNotFoundException.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/model/Task.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/service/WorkPulseService.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/controller/TaskController.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/model/TeamMember.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/model/PagedResponse.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/controller/MemberController.java
+/home/ivanko/projects/demo/src/main/java/company/project/demo/controller/ProjectController.java
